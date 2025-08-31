@@ -8,7 +8,7 @@ O objetivo deste projeto é demonstrar a Conjectura de Collatz, que afirma que, 
 
 ## Tecnologias Utilizadas
 
-*   **Python 3.x**: A linguagem de programação utilizada para desenvolver o script.
+*   **Python 3.13**: A linguagem de programação utilizada para desenvolver o script.
 
 ## Como Usar
 

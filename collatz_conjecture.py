@@ -34,16 +34,28 @@ def collatz(number):
     else:
         return 3 * number + 1
 
-print('Enter number:')
 while True:
-    try:
-        n = int(input())
-        break
-    except ValueError:
-        print('Error: Invalid argument.')
+    print('Enter number (or type "exit" to quit):')
+    user_input = input()
 
-while n != 1:
-    n = collatz(n)
-    print(n)
+    if user_input.lower() == 'exit':
+        break # Sai do loop se o usuário digitar 'exit'
+
+    try:
+        n = int(user_input)
+    except ValueError:
+        print('Error: Invalid argument. Please enter an integer.')
+        continue # Volta para o início do loop para pedir outro número
+
+    if n <= 0:
+        print('Please enter a positive integer.')
+        continue
+
+    print(f'Collatz sequence for {n}:')
+    while n != 1:
+        n = collatz(n)
+        print(n)
+
+print("Programa encerrado. Até mais!")
 
 
